@@ -6,16 +6,16 @@
 
 ## Colors
 * Primary: #63A8E0, this color offers a good contrast from the white background and the other colors
-* Secondary: #24AF63
-* Highlight: #92140C
+* Secondary: #24AF63, works well with the primary color
+* Highlight: #92140C, contrast with the primary and secondary color, for visual clarity
 
 ## Fonts
-* Header: Kalnia (Serif)
-* Body: Fresca (Sans-serif)
+* Header: Kalnia (Serif), this font is a good balance as it is stylish enough for a header but still readable
+* Body: Fresca (Sans-serif), this font was selected with readability and accessibility in mind
 
 ## Spacing
-* Following standard spacing for components consitent with Semtx
-* Done through semtx, html var
+* Following standard spacing for components consistent with Semtx
+* Done through Semtx, HTML variables
 * --space-8: 2rem/32px
 * --space-12: 3rem/48px
 * --space-16: 4rem/64px
@@ -25,3 +25,19 @@
 ## Padding
 * Padding Bottom: --space-8/32px
 * Padding Top: --space-2/--space-4
+
+## Header
+
+## Body (Admin)
+
+## Footer
+
+## Buttons
+
+## Search Bars
+
+## Inputs
+
+## Tables
+
+## Pagination
