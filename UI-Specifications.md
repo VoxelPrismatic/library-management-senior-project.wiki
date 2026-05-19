@@ -1,4 +1,4 @@
-# Library Management System UI
+## Library Management System UI
 
 # Component library & CSS - Semtx with HTML and using a modified Semtx CSS style sheet. We used Semtx as it works well with HTMX and it was the best option out of all component libraries. We used tailwind CSS in conjunction with Semtx to style the pages and Semtx allowed us to shorten the long classes that are associated with tailwind CSS.
 
