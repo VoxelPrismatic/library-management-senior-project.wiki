@@ -1,9 +1,15 @@
+# Library Management System UI
+
+# Component library & CSS - Semtx with HTML and using a modified Semtx CSS style sheet. We used Semtx as it works well with HTMX and it was the best option out of all component libraries. We used tailwind CSS in conjunction with Semtx to style the pages and Semtx allowed us to shorten the long classes that are associated with tailwind CSS.
+
+# We used HTML components to standardize and increase efficiency when creating HTML pages
+
 # Colors
-* Primary: #63A8E0
+* Primary: #63A8E0, this color offers a good contrast from the white background and the other colors
 * Secondary: #24AF63
 * Highlight: #92140C
 
-# Fonts5
+# Fonts
 * Header: Kalnia (Serif)
 * Body: Fresca (Sans-serif)
 
