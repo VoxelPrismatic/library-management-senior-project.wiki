@@ -1,6 +1,6 @@
 # Library Management Wiki
 
-- [Home](Home.md)
+- [Home](wiki/Home.md)
 
 Chapter 1: Overview
 
