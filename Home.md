@@ -1,6 +1,6 @@
 # Library Management System - Technical Documentation
 
-This wiki is the primary technical documentation for this Library Management System project. It is designed to scale into a comprehensive, publication-ready reference (when exported to PDF). The goal is to explain what the system does, how it works, and how to build, operate, and extend it.
+This wiki is the primary technical documentation for this project. It is designed to scale into a comprehensive, publication-ready reference (when exported to PDF). The goal is to explain what the system does, how it works, and how to build, operate, and extend it.
 
 ## Start Here
 
