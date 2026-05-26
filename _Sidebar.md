@@ -96,8 +96,7 @@ Chapter 12: Project Management
 - [12.0 Project Management](12.0-project-management)
 - [12.1 Roles](12.1-roles)
 - [12.2 Sprint Cadence](12.2-sprint-cadence)
-- [12.3 Decision Log](12.3-decision-log)
-- [12.4 Release Notes](12.4-release-notes)
+- [12.3 Agile Workflow](12.3-agile-workflow)
 
 Chapter 13: Appendices
 
