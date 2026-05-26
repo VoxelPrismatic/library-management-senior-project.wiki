@@ -24,7 +24,6 @@ Chapter 3: Architecture
 - [3.1 Component Diagram](3.1-component-diagram)
 - [3.2 Data Flow](3.2-data-flow)
 - [3.3 Deployment Topology](3.3-deployment-topology)
-- [3.4 Design Decisions](3.4-design-decisions)
 
 Chapter 4: Data and Storage
 
